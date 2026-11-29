@@ -26,7 +26,7 @@ class Settings(BaseSettings):
 
     TRANSFORMER_MODEL: str = "distilbert-base-uncased-finetuned-sst-2-english"
     TRANSFORMER_NEUTRAL_THRESHOLD: float = 0.65
-    ENABLE_TRANSFORMER: bool = True
+    ENABLE_TRANSFORMER: bool = not IS_VERCEL
 
     MAX_CSV_SIZE_BYTES: int = 5 * 1024 * 1024  # 5 MB
 

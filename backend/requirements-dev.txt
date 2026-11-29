@@ -1,0 +1,6 @@
+-r requirements.txt
+transformers==4.47.1
+torch==2.2.2
+numpy<2.0.0
+pytest==8.3.4
+httpx==0.28.1
