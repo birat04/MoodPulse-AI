@@ -1,0 +1,84 @@
+{
+  "dataset_version": "1.0.0",
+  "cases": [
+    {"id": "TC001", "text": "This product is absolutely amazing!", "expected_sentiment": "positive", "category": "basic_positive", "difficulty": "easy", "description": "Clear positive sentiment with strong intensifier"},
+    {"id": "TC002", "text": "I love this phone.", "expected_sentiment": "positive", "category": "basic_positive", "difficulty": "easy", "description": "Direct positive preference"},
+    {"id": "TC003", "text": "Excellent customer service and fast delivery.", "expected_sentiment": "positive", "category": "basic_positive", "difficulty": "easy", "description": "Positive praise across two service attributes"},
+    {"id": "TC004", "text": "Best purchase I have made this year.", "expected_sentiment": "positive", "category": "basic_positive", "difficulty": "easy", "description": "Superlative positive customer satisfaction"},
+    {"id": "TC005", "text": "The quality is outstanding.", "expected_sentiment": "positive", "category": "basic_positive", "difficulty": "easy", "description": "Clear positive quality evaluation"},
+
+    {"id": "TC006", "text": "This product is terrible.", "expected_sentiment": "negative", "category": "basic_negative", "difficulty": "easy", "description": "Direct negative evaluation"},
+    {"id": "TC007", "text": "I hate this experience.", "expected_sentiment": "negative", "category": "basic_negative", "difficulty": "easy", "description": "Strong negative emotion verb"},
+    {"id": "TC008", "text": "The service was extremely disappointing.", "expected_sentiment": "negative", "category": "basic_negative", "difficulty": "easy", "description": "Intensified negative service feedback"},
+    {"id": "TC009", "text": "The product stopped working after two days.", "expected_sentiment": "negative", "category": "basic_negative", "difficulty": "medium", "description": "Implicit negative via functional failure"},
+    {"id": "TC010", "text": "Waste of money.", "expected_sentiment": "negative", "category": "basic_negative", "difficulty": "easy", "description": "Idiomatic negative value judgment"},
+
+    {"id": "TC011", "text": "The package arrived yesterday.", "expected_sentiment": "neutral", "category": "neutral", "difficulty": "easy", "description": "Factual delivery statement without sentiment"},
+    {"id": "TC012", "text": "The phone has a 6.5-inch display.", "expected_sentiment": "neutral", "category": "neutral", "difficulty": "easy", "description": "Objective hardware specification"},
+    {"id": "TC013", "text": "I purchased this product online.", "expected_sentiment": "neutral", "category": "neutral", "difficulty": "easy", "description": "Factual transaction statement"},
+    {"id": "TC014", "text": "The company was founded in 2010.", "expected_sentiment": "neutral", "category": "neutral", "difficulty": "easy", "description": "Historical fact with zero polarity"},
+    {"id": "TC015", "text": "The meeting is scheduled for tomorrow.", "expected_sentiment": "neutral", "category": "neutral", "difficulty": "easy", "description": "Informational scheduling statement"},
+
+    {"id": "TC016", "text": "The camera is amazing, but the battery is terrible.", "expected_sentiment": "mixed", "category": "mixed", "difficulty": "medium", "description": "Classic contrast conjunction with opposite aspect polarities", "expected_aspects": [{"aspect": "Camera", "sentiment": "positive"}, {"aspect": "Battery", "sentiment": "negative"}]},
+    {"id": "TC017", "text": "I love the design, although the price is too high.", "expected_sentiment": "mixed", "category": "mixed", "difficulty": "medium", "description": "Positive aesthetic vs negative pricing", "expected_aspects": [{"aspect": "Design", "sentiment": "positive"}, {"aspect": "Price", "sentiment": "negative"}]},
+    {"id": "TC018", "text": "Delivery was fast, but customer service was disappointing.", "expected_sentiment": "mixed", "category": "mixed", "difficulty": "medium", "description": "Fast shipping contrasted with poor support", "expected_aspects": [{"aspect": "Delivery", "sentiment": "positive"}, {"aspect": "Customer Service", "sentiment": "negative"}]},
+    {"id": "TC019", "text": "The food tasted great, but the portion was small.", "expected_sentiment": "mixed", "category": "mixed", "difficulty": "hard", "description": "Positive taste contrasted with subtle negative portion size", "expected_aspects": [{"aspect": "Food", "sentiment": "positive"}, {"aspect": "Portion", "sentiment": "negative"}]},
+    {"id": "TC020", "text": "Excellent performance, disappointing build quality.", "expected_sentiment": "mixed", "category": "mixed", "difficulty": "medium", "description": "Comma-separated contrasting clauses without conjunction", "expected_aspects": [{"aspect": "Performance", "sentiment": "positive"}, {"aspect": "Build Quality", "sentiment": "negative"}]},
+
+    {"id": "TC021", "text": "I don't like this product.", "expected_sentiment": "negative", "category": "negation", "difficulty": "medium", "description": "Negated positive verb must flip to negative"},
+    {"id": "TC022", "text": "This is not a bad phone.", "expected_sentiment": "positive", "category": "negation", "difficulty": "hard", "description": "Litotes: negating 'bad' implies mild positive"},
+    {"id": "TC023", "text": "The service wasn't good.", "expected_sentiment": "negative", "category": "negation", "difficulty": "medium", "description": "Negated positive adjective"},
+    {"id": "TC024", "text": "I would never recommend this.", "expected_sentiment": "negative", "category": "negation", "difficulty": "medium", "description": "Negation via 'never' with positive verb"},
+    {"id": "TC025", "text": "The quality is not disappointing.", "expected_sentiment": "positive", "category": "negation", "difficulty": "hard", "description": "Double-polarity negation of a negative adjective"},
+
+    {"id": "TC026", "text": "Wow, another delay. Fantastic.", "expected_sentiment": "negative", "category": "sarcasm", "difficulty": "hard", "description": "Sarcastic praise ('Fantastic') following negative event ('delay')"},
+    {"id": "TC027", "text": "Great job breaking my phone.", "expected_sentiment": "negative", "category": "sarcasm", "difficulty": "hard", "description": "Ironic praise paired with destructive outcome"},
+    {"id": "TC028", "text": "Absolutely wonderful, my order arrived three weeks late.", "expected_sentiment": "negative", "category": "sarcasm", "difficulty": "hard", "description": "Positive opener contradicted by severe delivery delay"},
+    {"id": "TC029", "text": "I just love waiting two hours for support.", "expected_sentiment": "negative", "category": "sarcasm", "difficulty": "hard", "description": "Sarcastic 'love' applied to frustrating wait time"},
+    {"id": "TC030", "text": "Amazing experience, if you enjoy wasting money.", "expected_sentiment": "negative", "category": "sarcasm", "difficulty": "hard", "description": "Conditional sarcasm reversing positive opener"},
+
+    {"id": "TC031", "text": "This is amazing 😍🔥", "expected_sentiment": "positive", "category": "emoji", "difficulty": "easy", "description": "Positive text reinforced by positive emojis"},
+    {"id": "TC032", "text": "Worst purchase ever 😡", "expected_sentiment": "negative", "category": "emoji", "difficulty": "easy", "description": "Negative text reinforced by angry emoji"},
+    {"id": "TC033", "text": "I'm so happy with this 😊", "expected_sentiment": "positive", "category": "emoji", "difficulty": "easy", "description": "Positive emotion with smiling emoji"},
+    {"id": "TC034", "text": "Disappointed 😞", "expected_sentiment": "negative", "category": "emoji", "difficulty": "easy", "description": "Single negative word with sad emoji"},
+    {"id": "TC035", "text": "Perfect!!! ❤️", "expected_sentiment": "positive", "category": "emoji", "difficulty": "easy", "description": "Emphatic praise with heart emoji"},
+
+    {"id": "TC036", "text": "This phone is fire 🔥", "expected_sentiment": "positive", "category": "slang", "difficulty": "hard", "description": "Modern slang 'fire' meaning awesome"},
+    {"id": "TC037", "text": "That product sucks.", "expected_sentiment": "negative", "category": "slang", "difficulty": "easy", "description": "Informal negative verb 'sucks'"},
+    {"id": "TC038", "text": "This is legit awesome.", "expected_sentiment": "positive", "category": "slang", "difficulty": "easy", "description": "Informal intensifier 'legit' + positive"},
+    {"id": "TC039", "text": "Delivery was kinda trash.", "expected_sentiment": "negative", "category": "slang", "difficulty": "medium", "description": "Colloquial negative 'trash'"},
+    {"id": "TC040", "text": "The update is sick!", "expected_sentiment": "positive", "category": "slang", "difficulty": "hard", "description": "Polarity-inverted slang 'sick' meaning great"},
+
+    {"id": "TC041", "text": "Okay.", "expected_sentiment": "neutral", "category": "ambiguous", "difficulty": "medium", "description": "Minimalist acknowledgment with low emotional signal"},
+    {"id": "TC042", "text": "Fine.", "expected_sentiment": "neutral", "category": "ambiguous", "difficulty": "medium", "description": "Short ambiguous response"},
+    {"id": "TC043", "text": "Interesting.", "expected_sentiment": "neutral", "category": "ambiguous", "difficulty": "medium", "description": "Context-dependent neutral observation"},
+    {"id": "TC044", "text": "Sure.", "expected_sentiment": "neutral", "category": "ambiguous", "difficulty": "medium", "description": "Brief agreement without strong polarity"},
+    {"id": "TC045", "text": "Hmm.", "expected_sentiment": "neutral", "category": "ambiguous", "difficulty": "medium", "description": "Hesitation marker with uncertain sentiment"},
+
+    {"id": "TC046", "text": "The camera is great, but battery life sucks.", "expected_sentiment": "mixed", "category": "aspect", "difficulty": "medium", "description": "Aspect contrast with slang negative", "expected_aspects": [{"aspect": "Camera", "sentiment": "positive"}, {"aspect": "Battery Life", "sentiment": "negative"}]},
+    {"id": "TC047", "text": "Beautiful design and excellent display.", "expected_sentiment": "positive", "category": "aspect", "difficulty": "easy", "description": "Dual positive product aspects", "expected_aspects": [{"aspect": "Design", "sentiment": "positive"}, {"aspect": "Display", "sentiment": "positive"}]},
+    {"id": "TC048", "text": "Fast performance but overheating issues.", "expected_sentiment": "mixed", "category": "aspect", "difficulty": "hard", "description": "Positive speed vs negative thermal issue", "expected_aspects": [{"aspect": "Performance", "sentiment": "positive"}, {"aspect": "Overheating Issues", "sentiment": "negative"}]},
+    {"id": "TC049", "text": "The price is reasonable, but the quality is poor.", "expected_sentiment": "mixed", "category": "aspect", "difficulty": "medium", "description": "Fair pricing vs poor build quality", "expected_aspects": [{"aspect": "Price", "sentiment": "positive"}, {"aspect": "Quality", "sentiment": "negative"}]},
+    {"id": "TC050", "text": "Customer service was excellent, but delivery was late.", "expected_sentiment": "mixed", "category": "aspect", "difficulty": "medium", "description": "Strong support vs delayed shipping", "expected_aspects": [{"aspect": "Customer Service", "sentiment": "positive"}, {"aspect": "Delivery", "sentiment": "negative"}]},
+
+    {"id": "TC051", "text": "This phne is amazng.", "expected_sentiment": "positive", "category": "spelling", "difficulty": "hard", "description": "Misspelled 'phone' and 'amazing'"},
+    {"id": "TC052", "text": "The delivary was terible.", "expected_sentiment": "negative", "category": "spelling", "difficulty": "hard", "description": "Misspelled 'delivery' and 'terrible'"},
+    {"id": "TC053", "text": "I luv this product.", "expected_sentiment": "positive", "category": "spelling", "difficulty": "medium", "description": "Phonetic spelling 'luv'"},
+    {"id": "TC054", "text": "Worst experiance ever.", "expected_sentiment": "negative", "category": "spelling", "difficulty": "medium", "description": "Misspelled noun 'experience' with clear 'Worst'"},
+    {"id": "TC055", "text": "Excellant quality.", "expected_sentiment": "positive", "category": "spelling", "difficulty": "hard", "description": "Misspelled positive adjective 'excellent'"},
+
+    {"id": "TC056", "text": "I bought this laptop last month for remote work. The keyboard is super comfortable and the display is sharp. However, the fan noise gets loud under load and the battery drains faster than advertised. Overall it works for daily tasks, though the thermal design needs work.", "expected_sentiment": "mixed", "category": "long_form", "difficulty": "hard", "description": "Multi-sentence review mixing neutral facts, positive traits, and negative complaints"},
+    {"id": "TC057", "text": "We switched our entire team to this platform in January. Onboarding took two days. Since then, productivity has soared, support tickets are answered within minutes, and the reporting dashboard saves us hours every week. Truly a game changer.", "expected_sentiment": "positive", "category": "long_form", "difficulty": "medium", "description": "Long-form positive review with neutral setup context"},
+    {"id": "TC058", "text": "I really wanted to like this coffee maker. The stainless steel finish looks nice on the counter, I will admit. Unfortunately, it leaked water on day three, customer support never replied to my emails, and the replacement lid didn't fit. Complete headache.", "expected_sentiment": "negative", "category": "long_form", "difficulty": "hard", "description": "Long-form negative review with a minor positive concession"},
+
+    {"id": "TC059", "text": "The word terrible appears in this article.", "expected_sentiment": "neutral", "category": "false_positive", "difficulty": "hard", "description": "Metalanguage mention of a negative word without expressing sentiment"},
+    {"id": "TC060", "text": "I am discussing negative reviews, not giving one.", "expected_sentiment": "neutral", "category": "false_positive", "difficulty": "hard", "description": "Meta-commentary referencing negative reviews neutrally"},
+    {"id": "TC061", "text": "The product was described as excellent by another customer.", "expected_sentiment": "neutral", "category": "false_positive", "difficulty": "hard", "description": "Reported speech attributing sentiment to someone else"},
+    {"id": "TC062", "text": "I don't think this is terrible.", "expected_sentiment": "positive", "category": "false_positive", "difficulty": "hard", "description": "Negated strong negative word"},
+    {"id": "TC063", "text": "The complaint was resolved successfully.", "expected_sentiment": "positive", "category": "false_positive", "difficulty": "medium", "description": "Negative noun ('complaint') resolved positively"},
+
+    {"id": "TC064", "text": "यह फोन बहुत अच्छा है और कैमरा शानदार है।", "expected_sentiment": "positive", "category": "multilingual", "difficulty": "hard", "description": "Hindi positive review (out-of-scope for English-only models)", "out_of_scope": true},
+    {"id": "TC065", "text": "यो सेवा एकदमै नराम्रो छ।", "expected_sentiment": "negative", "category": "multilingual", "difficulty": "hard", "description": "Nepali negative feedback (out-of-scope for English-only models)", "out_of_scope": true},
+    {"id": "TC066", "text": "Delivery bahut late tha, not happy at all.", "expected_sentiment": "negative", "category": "multilingual", "difficulty": "hard", "description": "Hinglish code-mixed negative feedback (out-of-scope for English-only models)", "out_of_scope": true}
+  ]
+}
