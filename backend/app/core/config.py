@@ -1,9 +1,11 @@
+import os
 from pathlib import Path
 from typing import List
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 ROOT_DIR = Path(__file__).resolve().parents[3]
 ENV_FILE = ROOT_DIR / ".env"
+IS_VERCEL = bool(os.environ.get("VERCEL"))
 
 
 class Settings(BaseSettings):
@@ -13,9 +15,13 @@ class Settings(BaseSettings):
     SECRET_KEY: str = "moodpulse-local-dev-secret-key-change-in-production"
     JWT_ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 1440
-    DATABASE_URL: str = f"sqlite:///{(ROOT_DIR / 'backend' / 'moodpulse.db').as_posix()}"
+    DATABASE_URL: str = (
+        "sqlite:////tmp/moodpulse.db"
+        if IS_VERCEL
+        else f"sqlite:///{(ROOT_DIR / 'backend' / 'moodpulse.db').as_posix()}"
+    )
     CORS_ORIGINS: str = "http://localhost:3000,http://127.0.0.1:3000"
-    COOKIE_SECURE: bool = False
+    COOKIE_SECURE: bool = IS_VERCEL
     COOKIE_NAME: str = "moodpulse_access_token"
 
     TRANSFORMER_MODEL: str = "distilbert-base-uncased-finetuned-sst-2-english"

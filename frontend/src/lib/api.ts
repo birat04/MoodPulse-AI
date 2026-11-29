@@ -1,5 +1,11 @@
-export const API_BASE =
-  process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000/api/v1";
+export function getApiBase(): string {
+  if (typeof window === "undefined" && process.env.BACKEND_URL) {
+    return new URL("/api/v1", process.env.BACKEND_URL).toString().replace(/\/$/, "");
+  }
+  return process.env.NEXT_PUBLIC_API_URL || "/api/v1";
+}
+
+export const API_BASE = getApiBase();
 
 export class ApiError extends Error {
   status: number;
@@ -21,7 +27,7 @@ export async function apiFetch<T>(
     headers["Content-Type"] = "application/json";
   }
 
-  const res = await fetch(`${API_BASE}${path}`, {
+  const res = await fetch(`${getApiBase()}${path}`, {
     ...options,
     headers,
     credentials: "include",
